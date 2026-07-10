@@ -6,6 +6,7 @@ This is a solution to the [Four card feature section challenge on Frontend Mento
 
 - [Overview](#overview)
   - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -22,10 +23,14 @@ Users should be able to:
 
 - View the optimal layout for the site depending on their device's screen size (Mobile, Tablet, and Desktop).
 
+### Screenshot
+
+![Solution Screenshot](./images/screenshot.png)
+
 ### Links
 
-- Solution URL: [Add your GitHub repository URL here]
-- Live Site URL: [Add your GitHub Pages live URL here]
+- Solution URL: (https://github.com/doomyhub229/-16Four-card-feature-section/tree/main)
+- Live Site URL: (https://doomyhub229.github.io/-16Four-card-feature-section/)
 
 ## My process
 
@@ -72,7 +77,7 @@ Here is the CSS Grid approach I used to position the asymmetric desktop layout p
         grid-row: 2 / 4; 
     }
 }
-
+```
 ### Continued development
 
 I want to continue focusing on advanced CSS Grid techniques, specifically learning more about grid template areas. I also want to dive deeper into responsive typography and fluid spacing to minimize the number of media queries needed between breakpoints.
@@ -86,3 +91,6 @@ I collaborated closely with an AI assistant to debug and optimize the layout res
 - **What worked well:** The AI was excellent at recognizing structural limitations (like intermediate wrapper column divs) and providing clean CSS alternatives (`justify-self`, `grid-row`) that aligned the design perfectly with the Figma files.
 
 ## Author
+
+* **GitHub** - [@doomyhub229](https://github.com/doomyhub229)
+* **Frontend Mentor** -  [@doomyhub229](https://www.frontendmentor.io/profile/doomyhub229)
