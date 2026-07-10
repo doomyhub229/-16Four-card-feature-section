@@ -17,6 +17,11 @@ This is a solution to the [Four card feature section challenge on Frontend Mento
 
 ## Overview
 
+This is a responsive web development challenge where I built a four-card feature section using a Mobile-First workflow and CSS Grid. Since I tackled this challenge without using the premium Figma design files, I focused heavily on replicating the visual proportions, spacing, and layout transitions purely by eye.
+
+### What to look for
+When reviewing the live site or screenshots, please note how the layout transitions smoothly from a single-column mobile view into a 3-column asymmetric grid layout on desktop screens (above 1200px), keeping the cards perfectly aligned and responsive.
+
 ### The challenge
 
 Users should be able to:
