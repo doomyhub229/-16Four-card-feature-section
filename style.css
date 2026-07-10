@@ -89,22 +89,23 @@ main {
     width: 100%;
     max-width: 21.875rem;
     overflow: hidden;
+    border-top: 0.25rem solid transparent;
 }
 
 .card-cyan {
-    border-top: 0.25rem solid var(--clr-cyan);
+    border-top-color: var(--clr-cyan);
 }
 
 .card-red {
-    border-top: 0.25rem solid var(--clr-red);
+    border-top-color: var(--clr-red);
 }
 
 .card-orange {
-    border-top: 0.25rem solid var(--clr-orange);
+    border-top-color: var(--clr-orange);
 }
 
 .card-blue {
-    border-top: 0.25rem solid var(--clr-blue);
+    border-top-color: var(--clr-blue);
 }
 
 .card h2 {
