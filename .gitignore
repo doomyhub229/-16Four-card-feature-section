@@ -1,0 +1,11 @@
+# Frontend Mentor design and asset files
+design/
+style-guide.md
+
+# System files (unnecessary hidden OS files)
+.DS_Store
+Thumbs.db
+
+# Local text editor configuration folders
+.vscode/
+.idea/
