@@ -5,6 +5,7 @@
     margin: 0;
     box-sizing: border-box;
 }
+
 :root {
     /* Font-family */
     --font-main: "Poppins", sans-serif;
@@ -40,15 +41,17 @@ main {
     align-items: center;
     padding: 3.75rem 1.25rem;
 }
+
 .title-wrapper {
     text-align: center;
     padding: 0 2rem;
-    margin-bottom: 3.75rem; 
+    margin-bottom: 3.75rem;
 }
 
 .title-wrapper h1 {
     font-size: 1.5rem;
-    font-weight: 200; /* Extra-light look for the first line */
+    font-weight: 200;
+    /* Extra-light look for the first line */
     color: var(--clr-grey-500);
     line-height: 1.3;
     margin-bottom: 1rem;
@@ -78,12 +81,6 @@ main {
     width: 100%;
     max-width: 69.375rem;
     margin: 0 auto;
-}
-
-.column {
-    display: flex;
-    flex-direction: column;
-    row-gap:  2rem;
 }
 
 .card {
@@ -130,7 +127,7 @@ main {
 .card img {
     display: block;
     margin-left: auto;
-    margin-top: 2rem; 
+    margin-top: 2rem;
 }
 
 /* Tablet layout: 2 equal columns with explicit row tracking */
@@ -139,32 +136,33 @@ main {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 1.875rem;
-        justify-content: center; /* Keeps the grid tracks centered */
+        justify-content: center;
+        /* Keeps the grid tracks centered */
     }
 
     /* Row 1: Team Builder takes full width and centers itself */
-    .card-red { 
+    .card-red {
         grid-column: span 2;
         grid-row: 1;
         justify-self: center;
     }
-    
+
     /* Row 2: Supervisor on the left, aligned to the right side of its column */
-    .card-cyan { 
+    .card-cyan {
         grid-column: 1;
         grid-row: 2;
-        justify-self: end; 
+        justify-self: end;
     }
-    
+
     /* Row 2: Karma on the right, aligned to the left side of its column */
-    .card-orange { 
+    .card-orange {
         grid-column: 2;
         grid-row: 2;
-        justify-self: start; 
+        justify-self: start;
     }
-    
+
     /* Row 3: Calculator takes full width and centers itself */
-    .card-blue { 
+    .card-blue {
         grid-column: span 2;
         grid-row: 3;
         justify-self: center;
@@ -173,16 +171,16 @@ main {
 
 /* Desktop layout: 3 columns, 4 rows grid for perfect vertical alignment */
 @media only screen and (min-width: 1200px) {
-    
-    .title-wrapper h1 {
-    font-size: 2.25rem;
-    letter-spacing: 0.016rem;
-}
 
-.title-wrapper p {
-    font-size: 0.938rem;
-}
-    
+    .title-wrapper h1 {
+        font-size: 2.25rem;
+        letter-spacing: 0.016rem;
+    }
+
+    .title-wrapper p {
+        font-size: 0.938rem;
+    }
+
     .card-wrapper {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
@@ -192,23 +190,23 @@ main {
     }
 
     /* Target each card directly into its precise desktop position */
-    .card-cyan { 
+    .card-cyan {
         grid-column: 1;
-        grid-row: 2 / 4; 
+        grid-row: 2 / 4;
         margin-left: auto;
     }
-    
-    .card-red { 
+
+    .card-red {
         grid-column: 2;
-        grid-row: 1 / 3; 
+        grid-row: 1 / 3;
     }
-    
-    .card-orange { 
+
+    .card-orange {
         grid-column: 2;
-        grid-row: 3 / 5; 
+        grid-row: 3 / 5;
     }
-    
-    .card-blue { 
+
+    .card-blue {
         grid-column: 3;
         grid-row: 2 / 4;
     }
